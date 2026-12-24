@@ -1,4 +1,9 @@
-h1{
+h1 {
     color: red;
-    text-transfrom: uppercase;
+    text-transform: uppercase;
 }
+img {
+    width: 25%;
+    height: auto;
+}
+      
